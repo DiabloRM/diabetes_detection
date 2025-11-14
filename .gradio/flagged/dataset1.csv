@@ -1,0 +1,2 @@
+Upload Retinal Scan Image,Prediction Result,timestamp
+.gradio/flagged/Upload Retinal Scan Image/16873e50fae1016ee73d/0a4e1a29ffff.png,"{""label"": ""Not Diabetic"", ""confidences"": [{""label"": ""Not Diabetic"", ""confidence"": 0.9520017467439175}, {""label"": ""Diabetic"", ""confidence"": 0.047998253256082535}]}",2025-06-28 11:25:38.150113
